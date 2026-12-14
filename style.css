@@ -191,3 +191,4 @@ footer { background: var(--pale); padding: 64px 0; }
   h2 { font-size: 22px; }
   article { padding-block: 24px; }
 }
+.services .academy-credit{margin-top:16px}.services .academy-result{display:block;width:clamp(104px,17vw,144px);aspect-ratio:1;margin-top:8px}.services .academy-result img{display:block;width:100%;height:100%;object-fit:contain}
